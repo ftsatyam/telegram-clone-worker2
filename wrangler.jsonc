@@ -9,7 +9,7 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "telegram-clone-worker-db","database_id": "38236df6-55c2-4bf5-9e87-560e17c0dd10"
+      "database_name": "telegram-clone-worker-db","database_id": "6e969794-99df-48b2-82c6-a36deeda1ea3"
     }
   ],
   "triggers": {
